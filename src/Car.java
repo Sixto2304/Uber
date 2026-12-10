@@ -1,19 +1,17 @@
 public class Car {
     Integer id;
     String license;
-    String driver;
+    Account driver;
     Integer passenger;
 
 
-    public Car(Integer id, String license, String driver, Integer passenger) {
-        this.id = id;
+    public Car( String license, Account driver) {
         this.license = license;
         this.driver = driver;
-        this.passenger = passenger;
     }
 
-    public void mostrardetalles(){
-        System.out.println(" Car " + id + " " + license + " " + driver + " " + passenger);
+    public void PrintDataCar(){
+        System.out.println(" License" + license + "Name driver" + driver.name + "Passenger: " + passenger);
     }
 
 }
